@@ -1,0 +1,55 @@
+.app {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.app__title {
+  text-align: center;
+}
+
+.app__search {
+  width: 100%;
+  padding: 10px;
+  margin: 20px 0;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form input {
+  padding: 10px;
+}
+
+.form button {
+  padding: 10px;
+  background: rgb(140, 15, 199);
+  color: white;
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin-top: -5px;
+  margin-bottom: 5px;
+}
+
+.users {
+  display: grid;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.users {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.user-card {
+  padding: 15px;
+  border: 1px solid;
+  background: #eadaf9;
+}
